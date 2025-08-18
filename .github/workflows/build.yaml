@@ -10,8 +10,7 @@ jobs:
     environment: workflow-approval
     steps:
       - name: Approve workflow
-        run: |
-          echo "::debug::Approve"
+        run: echo Test.
 
   build:
     name: Build
